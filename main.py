@@ -3,6 +3,12 @@
 The laptop finds a neighbor printer first.
 Its own router loses that small race.
 Betrayal gets a MAC address here.
+The router sits close and still loses.
+Signal bars promise more than they deliver.
+A printer next door should not win.
+That small humiliation carries the roast.
+One line leaves no room for excuses.
+The network name stays out of it.
 Nothing is fetched from any network.
 The same bytes come out every run.
 """
